@@ -29,7 +29,7 @@ const App = () => {
         <Route path="/login" element={<Login />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/cart" element={<Cart />} />
-        <Route path="/shiping" element={<Address />} />
+        <Route path="/shipping" element={<Address />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/orderconfirmation" element={<OrderConfirmation />} />
       </Routes>
