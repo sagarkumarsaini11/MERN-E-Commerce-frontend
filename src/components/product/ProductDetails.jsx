@@ -8,7 +8,7 @@ import RelatedProduct from "./RelatedProduct";
 const ProductDetails = () => {
   const [product, setProduct] = useState(null);
   const { id } = useParams();
-  const url = "http://localhost:1000/api";
+  const url = "https://e-commerce-web-wgz0.onrender.com/api";
 
   useEffect(() => {
     const fetchProduct = async () => {
